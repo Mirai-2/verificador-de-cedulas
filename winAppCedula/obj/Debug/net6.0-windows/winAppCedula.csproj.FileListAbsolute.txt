@@ -1,0 +1,17 @@
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\bin\Debug\net6.0-windows\winAppCedula.exe
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\bin\Debug\net6.0-windows\winAppCedula.deps.json
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\bin\Debug\net6.0-windows\winAppCedula.runtimeconfig.json
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\bin\Debug\net6.0-windows\winAppCedula.dll
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\bin\Debug\net6.0-windows\winAppCedula.pdb
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\obj\Debug\net6.0-windows\winAppCedula.csproj.AssemblyReference.cache
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\obj\Debug\net6.0-windows\winAppCedula.Form1.resources
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\obj\Debug\net6.0-windows\winAppCedula.csproj.GenerateResource.cache
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\obj\Debug\net6.0-windows\winAppCedula.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\obj\Debug\net6.0-windows\winAppCedula.AssemblyInfoInputs.cache
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\obj\Debug\net6.0-windows\winAppCedula.AssemblyInfo.cs
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\obj\Debug\net6.0-windows\winAppCedula.csproj.CoreCompileInputs.cache
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\obj\Debug\net6.0-windows\winAppCedula.dll
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\obj\Debug\net6.0-windows\refint\winAppCedula.dll
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\obj\Debug\net6.0-windows\winAppCedula.pdb
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\obj\Debug\net6.0-windows\winAppCedula.genruntimeconfig.cache
+C:\Users\SOFTWARE.DESKTOP-1UFNM14\Documents\winAppCedula\winAppCedula\obj\Debug\net6.0-windows\ref\winAppCedula.dll
